@@ -76,11 +76,11 @@ public class MedicalNote {
 
   /**
    * Identifiant partagé du patient concerné par l&#39;observation, a remplir
-   *obligatoirement si ce patient existe et est identifié dans le système
-   *emetteur,   Valorisé comme suit lors de sa création :  {OrgId
-   *émetteur}.patient.{n°patient unique dans le système émetteur}  OU, si un
-   *n°patient unique n&#39;existe pas dans le système émetteur : {ID
-   *émetteur}.{senderCaseId}.patient.{numéro d’ordre chronologique au dossier}
+   * obligatoirement si ce patient existe et est identifié dans le système
+   * emetteur,   Valorisé comme suit lors de sa création :  {OrgId
+   * émetteur}.patient.{n°patient unique dans le système émetteur}  OU, si un
+   * n°patient unique n&#39;existe pas dans le système émetteur : {ID
+   * émetteur}.{senderCaseId}.patient.{numéro d’ordre chronologique au dossier}
    * @return patientId
    **/
   @JsonProperty(JSON_PROPERTY_PATIENT_ID)
@@ -127,13 +127,13 @@ public class MedicalNote {
 
   /**
    * Identifiant partagé de l&#39;observation, généré une seule fois par le
-   *système du partenaire qui créé l&#39;observation Il est valorisé comme suit
-   *lors de sa création :  {OrgId émetteur}.medicalNote.{ID unique de
-   *l’observation dans le système émetteur}  OU - uniquement dans le cas où un
-   *ID unique de la note n&#39;est pas disponible dans le système :  {OrgId
-   *émetteur}.medicalNote.{senderCaseId}.{numéro chronologique de l’observation}
-   *Cet identifiant a vocation à devenir obligatoire pour permettre les mises à
-   *jour, il est laissé en facultatif temporairement.
+   * système du partenaire qui créé l&#39;observation Il est valorisé comme suit
+   * lors de sa création :  {OrgId émetteur}.medicalNote.{ID unique de
+   * l’observation dans le système émetteur}  OU - uniquement dans le cas où un
+   * ID unique de la note n&#39;est pas disponible dans le système :  {OrgId
+   * émetteur}.medicalNote.{senderCaseId}.{numéro chronologique de
+   * l’observation}  Cet identifiant a vocation à devenir obligatoire pour
+   * permettre les mises à jour, il est laissé en facultatif temporairement.
    * @return medicalNoteId
    **/
   @JsonProperty(JSON_PROPERTY_MEDICAL_NOTE_ID)
@@ -157,7 +157,7 @@ public class MedicalNote {
 
   /**
    * A valoriser avec le groupe date heure de création de l&#39;observation.
-   *L&#39;indicateur de fuseau horaire Z ne doit pas être utilisé.
+   * L&#39;indicateur de fuseau horaire Z ne doit pas être utilisé.
    * @return creation
    **/
   @JsonProperty(JSON_PROPERTY_CREATION)
@@ -181,7 +181,7 @@ public class MedicalNote {
 
   /**
    * Champ libre qui permet de compléter les informations de nature médicales,
-   *faites par un ARM, un médecin ou un autre professionnel de santé.
+   * faites par un ARM, un médecin ou un autre professionnel de santé.
    * @return freetext
    **/
   @JsonProperty(JSON_PROPERTY_FREETEXT)

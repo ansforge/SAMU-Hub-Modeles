@@ -155,9 +155,9 @@ public class Regulation {
 
   /**
    * Type d’équipe (médical, paramédicale, secouriste). A valoriser par un code
-   *de la nomenclature  SI-SAMU-NIVSOIN. Permet de déduire avec la donnée
-   *\&quot;niveau de médicalisation du transport\&quot;, si un UMHP est devenu
-   *un SMUR.
+   * de la nomenclature  SI-SAMU-NIVSOIN. Permet de déduire avec la donnée
+   * \&quot;niveau de médicalisation du transport\&quot;, si un UMHP est devenu
+   * un SMUR.
    * @return medicalLevel
    **/
   @JsonProperty(JSON_PROPERTY_MEDICAL_LEVEL)

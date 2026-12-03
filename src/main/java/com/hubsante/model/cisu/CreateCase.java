@@ -104,13 +104,13 @@ public class CreateCase implements com.hubsante.model.edxl.UseCaseWithCaseId {
 
   /**
    * Identifiant partagé de l&#39;affaire/dossier, généré une seule fois par le
-   *système du partenaire qui recoit la primo-demande de secours (créateur du
-   *dossier).  Il est valorisé comme suit lors de sa création :
-   *{pays}.{domaine}.{organisation}.{senderCaseId}  Il doit pouvoir être généré
-   *de façon décentralisée et ne présenter aucune ambiguïté.  Il doit être
-   *unique dans l&#39;ensemble des systèmes : le numéro de dossier fourni par
-   *celui qui génère l&#39;identifiant partagé doit donc être un numéro unique
-   *dans son système.
+   * système du partenaire qui recoit la primo-demande de secours (créateur du
+   * dossier).  Il est valorisé comme suit lors de sa création :
+   * {pays}.{domaine}.{organisation}.{senderCaseId}  Il doit pouvoir être généré
+   * de façon décentralisée et ne présenter aucune ambiguïté.  Il doit être
+   * unique dans l&#39;ensemble des systèmes : le numéro de dossier fourni par
+   * celui qui génère l&#39;identifiant partagé doit donc être un numéro unique
+   * dans son système.
    * @return caseId
    **/
   @JsonProperty(JSON_PROPERTY_CASE_ID)
@@ -134,7 +134,7 @@ public class CreateCase implements com.hubsante.model.edxl.UseCaseWithCaseId {
 
   /**
    * A valoriser avec le numéro du dossier dans le SI de l&#39;émetteur du
-   *message.
+   * message.
    * @return senderCaseId
    **/
   @JsonProperty(JSON_PROPERTY_SENDER_CASE_ID)
@@ -158,12 +158,12 @@ public class CreateCase implements com.hubsante.model.edxl.UseCaseWithCaseId {
 
   /**
    * A valoriser avec le groupe date heure de création du dossier/affaire.
-   *Spécificité 15-18 : A valoriser avec le groupe date heure de début de
-   *partage lié à la création de l&#39;affaire (et donc de génération du
-   *caseId).  Lors de l&#39;ajout d&#39;une nouvelle alerte, la valeur de ce
-   *champ ne doit pas être modifiée.   L&#39;indicateur de fuseau horaire Z ne
-   *doit pas être utilisé. Il doit être renseigné à la fin du processus de la
-   *création de la première alerte.
+   * Spécificité 15-18 : A valoriser avec le groupe date heure de début de
+   * partage lié à la création de l&#39;affaire (et donc de génération du
+   * caseId).  Lors de l&#39;ajout d&#39;une nouvelle alerte, la valeur de ce
+   * champ ne doit pas être modifiée.   L&#39;indicateur de fuseau horaire Z ne
+   * doit pas être utilisé. Il doit être renseigné à la fin du processus de la
+   * création de la première alerte.
    * @return creation
    **/
   @JsonProperty(JSON_PROPERTY_CREATION)
@@ -187,8 +187,8 @@ public class CreateCase implements com.hubsante.model.edxl.UseCaseWithCaseId {
 
   /**
    * Indique le numéro de version du référentiel des nomenclatures des codes
-   *transmis.  Cela permet aux différents systèmes de s&#39;assurer qu&#39;ils
-   *utilisent la même version des codes de nomenclature que leurs partenaires.
+   * transmis.  Cela permet aux différents systèmes de s&#39;assurer qu&#39;ils
+   * utilisent la même version des codes de nomenclature que leurs partenaires.
    * @return referenceVersion
    **/
   @JsonProperty(JSON_PROPERTY_REFERENCE_VERSION)

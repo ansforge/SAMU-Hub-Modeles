@@ -132,7 +132,7 @@ public class State {
 
   /**
    * A valoriser avec la date et heure d&#39;engagement de changement vers le
-   *nouveau statut
+   * nouveau statut
    * @return datetime
    **/
   @JsonProperty(JSON_PROPERTY_DATETIME)
@@ -179,7 +179,7 @@ public class State {
 
   /**
    * A valoriser de manière à indiquer la disponibilité du vecteur. TRUE &#x3D;
-   *DISPONIBLE FALSE &#x3D; INDISPONIBLE VIDE &#x3D; INCONNU
+   * DISPONIBLE FALSE &#x3D; INDISPONIBLE VIDE &#x3D; INCONNU
    * @return availability
    **/
   @JsonProperty(JSON_PROPERTY_AVAILABILITY)

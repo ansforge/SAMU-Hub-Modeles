@@ -69,8 +69,8 @@ public class Geometry {
 
   /**
    * A valoriser avec le groupe date heure de renseignement des coordonnées du
-   *point clé de la localisation.  Permet de connaître la fraîcheur et donc la
-   *pertinence des informations pour intervenir.
+   * point clé de la localisation.  Permet de connaître la fraîcheur et donc la
+   * pertinence des informations pour intervenir.
    * @return datetime
    **/
   @JsonProperty(JSON_PROPERTY_DATETIME)
@@ -117,15 +117,15 @@ public class Geometry {
 
   /**
    * Objet gml (équivalent xml du geojson). Le langage GML permet de décrire une
-   *forme dans un système de projection donné.  Dans le cas d&#39;une alerte
-   *donnée sur une zone géographique non précise (par exemple une section
-   *d&#39;autoroute ou une zone sur un chemin de randonnée), une indication sur
-   *la zone de recherche peut être fournie. En XML, un objet gml est encapsulé
-   *dans une balise &lt;sketch
-   *xmlns:gml&#x3D;&#39;http://www.opengis.net/gml&#39;
-   *version&#x3D;&#39;1.0&#39; &gt; &lt;/sketch&gt; En JSON, les balises sont
-   *reprises depuis le modèle gml Voir http://www.opengis.net/gml pour le format
-   *de l&#39;objet sketch
+   * forme dans un système de projection donné.  Dans le cas d&#39;une alerte
+   * donnée sur une zone géographique non précise (par exemple une section
+   * d&#39;autoroute ou une zone sur un chemin de randonnée), une indication sur
+   * la zone de recherche peut être fournie. En XML, un objet gml est encapsulé
+   * dans une balise &lt;sketch
+   * xmlns:gml&#x3D;&#39;http://www.opengis.net/gml&#39;
+   * version&#x3D;&#39;1.0&#39; &gt; &lt;/sketch&gt; En JSON, les balises sont
+   * reprises depuis le modèle gml Voir http://www.opengis.net/gml pour le
+   * format de l&#39;objet sketch
    * @return sketch
    **/
   @JsonProperty(JSON_PROPERTY_SKETCH)

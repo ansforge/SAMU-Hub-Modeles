@@ -108,8 +108,8 @@ public class Operator {
 
   /**
    * A valoriser si besoin avec la valeur souhaitée, en fonction des préférences
-   *de chaque partenaire : cela peut être le nom et prénom de l&#39;opérateur,
-   *ou un identifiant.
+   * de chaque partenaire : cela peut être le nom et prénom de l&#39;opérateur,
+   * ou un identifiant.
    * @return label
    **/
   @JsonProperty(JSON_PROPERTY_LABEL)
@@ -133,7 +133,7 @@ public class Operator {
 
   /**
    * A valoriser avec le rôle de l&#39;opérateur au sein de l&#39;entité
-   *émettrice du message :
+   * émettrice du message :
    * @return role
    **/
   @JsonProperty(JSON_PROPERTY_ROLE)

@@ -306,9 +306,9 @@ public class CaseDetails {
 
   /**
    * A valoriser avec l&#39;état du dossier dans le système émetteur Spécificité
-   *15-15 : peut être ignoré en réception, partagé à titre indicatif uniquement
-   *Spécificité 15-SMUR : à utiliser à minima pour transmettre le statut CLOTURE
-   *à la tablette
+   * 15-15 : peut être ignoré en réception, partagé à titre indicatif uniquement
+   * Spécificité 15-SMUR : à utiliser à minima pour transmettre le statut
+   * CLOTURE à la tablette
    * @return status
    **/
   @JsonProperty(JSON_PROPERTY_STATUS)
@@ -332,7 +332,7 @@ public class CaseDetails {
 
   /**
    * Décrit le type de professionnel médical à qui le dossier est attribué :
-   *médecin généraliste, médecin urgentiste etc.
+   * médecin généraliste, médecin urgentiste etc.
    * @return attribution
    **/
   @JsonProperty(JSON_PROPERTY_ATTRIBUTION)
@@ -379,9 +379,9 @@ public class CaseDetails {
 
   /**
    * Décrit le niveau de soins global du dossier identifié au cours de
-   *l&#39;acte de régulation médicale : s&#39;il y a plusieurs niveaux de soins
-   *différents pour chaque patient, on indique ici le niveau le plus grave.
-   *cf.nomenclature associée.
+   * l&#39;acte de régulation médicale : s&#39;il y a plusieurs niveaux de soins
+   * différents pour chaque patient, on indique ici le niveau le plus grave.
+   * cf.nomenclature associée.
    * @return careLevel
    **/
   @JsonProperty(JSON_PROPERTY_CARE_LEVEL)

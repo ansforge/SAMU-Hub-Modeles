@@ -135,20 +135,20 @@ public class Alert {
 
   /**
    * Identifiant technique unique de l&#39;alerte. Il doit pouvoir être généré
-   *automatiquement par le système émetteur et ne doit pas avoir de
-   *signification / utilisation particulière par les différents systèmes pour
-   *garantir leur découplage. Voir la description de l&#39;identifiant de
-   *l&#39;affaire pour voir le format. Lorsqu’une alerte est générée dans NexSIS
-   *et crée une affaire, elle est qualifiée d’Alerte Initiale. a) Si cette
-   *dernière concerne un partenaire (caractère médical pour la Santé par
-   *exemple), elle est relayée seule dans le message. Il y’a un seul objet
-   *initialAlert. b) Sinon, une autre alerte liée à la même affaire peut être
-   *déclarée ultérieurement, concernant cette fois le partenaire. Lorsqu’elle
-   *est déclarée cette Nouvelle Alerte est relayée avec l’Alerte Initiale pour
-   *partager un contexte commun. Dans le message de création d’affaire il y’a
-   *deux objets alerte : initialAlert et newAlert. Le rattachement des messages
-   *à une affaire doivent s&#39;appuyer sur les caseId et non les alertId qui
-   *peuvent varier d&#39;un système à l&#39;autre.
+   * automatiquement par le système émetteur et ne doit pas avoir de
+   * signification / utilisation particulière par les différents systèmes pour
+   * garantir leur découplage. Voir la description de l&#39;identifiant de
+   * l&#39;affaire pour voir le format. Lorsqu’une alerte est générée dans
+   * NexSIS et crée une affaire, elle est qualifiée d’Alerte Initiale. a) Si
+   * cette dernière concerne un partenaire (caractère médical pour la Santé par
+   * exemple), elle est relayée seule dans le message. Il y’a un seul objet
+   * initialAlert. b) Sinon, une autre alerte liée à la même affaire peut être
+   * déclarée ultérieurement, concernant cette fois le partenaire. Lorsqu’elle
+   * est déclarée cette Nouvelle Alerte est relayée avec l’Alerte Initiale pour
+   * partager un contexte commun. Dans le message de création d’affaire il y’a
+   * deux objets alerte : initialAlert et newAlert. Le rattachement des messages
+   * à une affaire doivent s&#39;appuyer sur les caseId et non les alertId qui
+   * peuvent varier d&#39;un système à l&#39;autre.
    * @return id
    **/
   @JsonProperty(JSON_PROPERTY_ID)
@@ -195,11 +195,11 @@ public class Alert {
 
   /**
    * Permet d&#39;attirer l&#39;attention des forces partenaires sur une affaire
-   *pour le faire sortir du lot. Eventuellement automatisé en fonction des
-   *critères saisis et de leur paramétrage, ou renseigné par l&#39;opérateur.
-   *Prend les valeurs définies dans la nomenclature CISU : - standard : STANDARD
-   *- signalé : ATTENTION Les systèmes peuvent proposer des fonctionnalités
-   *faisant ressortir les dossiers avec le libellé ATTENTION
+   * pour le faire sortir du lot. Eventuellement automatisé en fonction des
+   * critères saisis et de leur paramétrage, ou renseigné par l&#39;opérateur.
+   * Prend les valeurs définies dans la nomenclature CISU : - standard :
+   * STANDARD - signalé : ATTENTION Les systèmes peuvent proposer des
+   * fonctionnalités faisant ressortir les dossiers avec le libellé ATTENTION
    * @return reporting
    **/
   @JsonProperty(JSON_PROPERTY_REPORTING)

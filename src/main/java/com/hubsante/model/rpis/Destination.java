@@ -632,7 +632,7 @@ public class Destination {
 
   /**
    * A valoriser par le code de la nomenclature ActiviteOperationnelle (à
-   *venir).
+   * venir).
    * @return healthcareType
    **/
   @JsonProperty(JSON_PROPERTY_HEALTHCARE_TYPE)

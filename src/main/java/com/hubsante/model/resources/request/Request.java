@@ -234,11 +234,11 @@ public class Request {
 
   /**
    * Identifiant unique partagé de la demande de ressource,  généré une seule
-   *fois par le système du partenaire qui émet la demande  Il est valorisé comme
-   *suit lors de sa création :  {orgID}.request.{ID unique de la demande dans le
-   *système émetteur}  OU - uniquement si un ID unique de la demande n&#39;est
-   *pas disponible :  {OrgId émetteur}.request.{senderCaseId}.{numéro d’ordre
-   *chronologique}
+   * fois par le système du partenaire qui émet la demande  Il est valorisé
+   * comme suit lors de sa création :  {orgID}.request.{ID unique de la demande
+   * dans le système émetteur}  OU - uniquement si un ID unique de la demande
+   * n&#39;est pas disponible :  {OrgId émetteur}.request.{senderCaseId}.{numéro
+   * d’ordre chronologique}
    * @return requestId
    **/
   @JsonProperty(JSON_PROPERTY_REQUEST_ID)
@@ -285,7 +285,7 @@ public class Request {
 
   /**
    * A valoriser avec le cadre conventionnel de la demande. Cf nomenclature
-   *associée
+   * associée
    * @return convention
    **/
   @JsonProperty(JSON_PROPERTY_CONVENTION)
@@ -309,7 +309,7 @@ public class Request {
 
   /**
    * A valoriser avec le motif de la demande de ressource auprès du partenaire.
-   *Cf Nomenclature associée.
+   * Cf Nomenclature associée.
    * @return purpose
    **/
   @JsonProperty(JSON_PROPERTY_PURPOSE)
@@ -333,7 +333,7 @@ public class Request {
 
   /**
    * A valoriser avec le délai d&#39;intervention maximum souhaité (cf.
-   *nomenclature associée)
+   * nomenclature associée)
    * @return deadline
    **/
   @JsonProperty(JSON_PROPERTY_DEADLINE)

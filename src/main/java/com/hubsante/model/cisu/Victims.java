@@ -174,9 +174,9 @@ public class Victims {
 
   /**
    * Identifie le type de la principale victime (celle dont l&#39;état de santé
-   *provoque le déclenchement de l&#39;envoi des secours). Prend les valeurs du
-   *référentiel CISU. Entre dans la détermination des partenaires impliqués par
-   *NexSIS.
+   * provoque le déclenchement de l&#39;envoi des secours). Prend les valeurs du
+   * référentiel CISU. Entre dans la détermination des partenaires impliqués par
+   * NexSIS.
    * @return mainVictim
    **/
   @JsonProperty(JSON_PROPERTY_MAIN_VICTIM)

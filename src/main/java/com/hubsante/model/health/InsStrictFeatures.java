@@ -104,7 +104,7 @@ public class InsStrictFeatures {
 
   /**
    * A valoriser avec le nom de naissance du patient. Egalement appelé nom de
-   *famille.
+   * famille.
    * @return birthName
    **/
   @JsonProperty(JSON_PROPERTY_BIRTH_NAME)

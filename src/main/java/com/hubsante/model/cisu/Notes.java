@@ -63,7 +63,7 @@ public class Notes {
 
   /**
    * A valoriser avec le groupe date heure de création de l&#39;information
-   *complémentaire
+   * complémentaire
    * @return creation
    **/
   @JsonProperty(JSON_PROPERTY_CREATION)
@@ -87,9 +87,9 @@ public class Notes {
 
   /**
    * A valoriser avec un texte libre contenant les indications complémentaires
-   *renseignées sur l&#39;alerte/appel.  Spécificités 15-15 : cet attribut ne
-   *doit pas être valorisé avec des notes à caractère médical, qui serait liée à
-   *un interrogatoire ARM ou médecin, ou à un patient en particulier
+   * renseignées sur l&#39;alerte/appel.  Spécificités 15-15 : cet attribut ne
+   * doit pas être valorisé avec des notes à caractère médical, qui serait liée
+   * à un interrogatoire ARM ou médecin, ou à un patient en particulier
    * @return freetext
    **/
   @JsonProperty(JSON_PROPERTY_FREETEXT)

@@ -85,8 +85,8 @@ public class City {
 
   /**
    * A valoriser avec le code INSEE de la commune actuelle sur la base du Code
-   *Officiel géographique en vigueur.  La valeur du code INSEE est obligatoire
-   *dès que le nom de la commune est renseigné (city.name).
+   * Officiel géographique en vigueur.  La valeur du code INSEE est obligatoire
+   * dès que le nom de la commune est renseigné (city.name).
    * @return inseeCode
    **/
   @JsonProperty(JSON_PROPERTY_INSEE_CODE)

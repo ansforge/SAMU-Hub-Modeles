@@ -162,13 +162,13 @@ public class DistributionElement extends ContentMessage {
 
   /**
    * Identifiant partagé de l&#39;affaire/dossier, généré une seule fois par le
-   *système du partenaire qui recoit la primo-demande de secours (créateur du
-   *dossier).  Il est valorisé comme suit lors de sa création :
-   *{pays}.{domaine}.{organisation}.{senderCaseId}  Il doit pouvoir être généré
-   *de façon décentralisée et ne présenter aucune ambiguïté.  Il doit être
-   *unique dans l&#39;ensemble des systèmes : le numéro de dossier fourni par
-   *celui qui génère l&#39;identifiant partagé doit donc être un numéro unique
-   *dans son système.
+   * système du partenaire qui recoit la primo-demande de secours (créateur du
+   * dossier).  Il est valorisé comme suit lors de sa création :
+   * {pays}.{domaine}.{organisation}.{senderCaseId}  Il doit pouvoir être généré
+   * de façon décentralisée et ne présenter aucune ambiguïté.  Il doit être
+   * unique dans l&#39;ensemble des systèmes : le numéro de dossier fourni par
+   * celui qui génère l&#39;identifiant partagé doit donc être un numéro unique
+   * dans son système.
    * @return messageId
    **/
   @JsonProperty(JSON_PROPERTY_MESSAGE_ID)
@@ -215,9 +215,9 @@ public class DistributionElement extends ContentMessage {
 
   /**
    * Groupe date heure de début de partage lié à l&#39;envoi du message. Il doit
-   *être cohérent avec le champ &lt;dateTimeSent&gt; de l&#39;enveloppe EDXL
-   *(voir DST).  L&#39;indicateur de fuseau horaire Z ne doit pas être utilisé.
-   *Le fuseau horaire pour UTC doit être représenté par &#39;-00:00&#39;
+   *  être cohérent avec le champ &lt;dateTimeSent&gt; de l&#39;enveloppe EDXL
+   * (voir DST).  L&#39;indicateur de fuseau horaire Z ne doit pas être utilisé.
+   * Le fuseau horaire pour UTC doit être représenté par &#39;-00:00&#39;
    * @return sentAt
    **/
   @JsonProperty(JSON_PROPERTY_SENT_AT)
@@ -264,7 +264,7 @@ public class DistributionElement extends ContentMessage {
 
   /**
    * Prend la valeur &lt;distributionStatus&gt; de l&#39;enveloppe EDXL (voir
-   *DST)
+   * DST)
    * @return status
    **/
   @JsonProperty(JSON_PROPERTY_STATUS)

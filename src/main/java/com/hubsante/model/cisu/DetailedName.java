@@ -67,10 +67,10 @@ public class DetailedName {
 
   /**
    * A valoriser avec le prénom et le nom usuel du requérant/appelant. Si les
-   *champs callerLastName et callerFirstName sont également renseignés, le champ
-   *callerName doit être valorisé ainsi : \&quot;{callerFirstName}
-   *{callerLastName}\&quot;.  Spécificités 15-18  : NexSIS ne dispose que de ces
-   *informations (concaténées) et pas de deux champs séparés.
+   * champs callerLastName et callerFirstName sont également renseignés, le
+   * champ callerName doit être valorisé ainsi : \&quot;{callerFirstName}
+   * {callerLastName}\&quot;.  Spécificités 15-18  : NexSIS ne dispose que de
+   * ces informations (concaténées) et pas de deux champs séparés.
    * @return complete
    **/
   @JsonProperty(JSON_PROPERTY_COMPLETE)
@@ -117,8 +117,8 @@ public class DetailedName {
 
   /**
    * A valoriser avec le prénom usuel du réquérant. Par convention les prénoms
-   *composés doivent préférablement être séparés par le caractère
-   *\&quot;-\&quot;
+   * composés doivent préférablement être séparés par le caractère
+   * \&quot;-\&quot;
    * @return firstName
    **/
   @JsonProperty(JSON_PROPERTY_FIRST_NAME)

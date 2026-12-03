@@ -214,10 +214,10 @@ public class Position {
 
   /**
    * A valoriser avec l&#39;identifiant partagé unique de la ressource engagée,
-   *normé comme suit : {orgID}.resource.{ID unique de la ressource partagée} OU
-   *- uniquement dans le cas où un ID unique de ressource ne peut pas être
-   *garanti par l&#39;organisation propriétaire :
-   *{orgID}.resource.{sendercaseId}.{n° d’ordre chronologique de la ressource}
+   * normé comme suit : {orgID}.resource.{ID unique de la ressource partagée} OU
+   * - uniquement dans le cas où un ID unique de ressource ne peut pas être
+   * garanti par l&#39;organisation propriétaire :
+   * {orgID}.resource.{sendercaseId}.{n° d’ordre chronologique de la ressource}
    * @return resourceId
    **/
   @JsonProperty(JSON_PROPERTY_RESOURCE_ID)
@@ -356,7 +356,7 @@ public class Position {
 
   /**
    * Indique si le moteur de la ressource est éteint (FAUX) ou allumé/en marche
-   *(VRAI)
+   * (VRAI)
    * @return engineOn
    **/
   @JsonProperty(JSON_PROPERTY_ENGINE_ON)
@@ -403,9 +403,9 @@ public class Position {
 
   /**
    * Définit le statut de disponibilité d&#39;une ressource. - DISPONIBLE :
-   *Lorsque la ressource est disponible - INDISPONIBLE : Lorsque la ressource
-   *n&#39;est pas disponible, celle-ci peut être engagée ou en maintenance -
-   *INCONNU : Lorsque le status est inconnu
+   * Lorsque la ressource est disponible - INDISPONIBLE : Lorsque la ressource
+   * n&#39;est pas disponible, celle-ci peut être engagée ou en maintenance -
+   * INCONNU : Lorsque le status est inconnu
    * @return status
    **/
   @JsonProperty(JSON_PROPERTY_STATUS)

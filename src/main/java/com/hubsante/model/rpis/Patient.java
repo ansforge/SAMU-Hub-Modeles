@@ -110,8 +110,8 @@ public class Patient {
 
   /**
    * Identifiant unique du patient.  A valoriser par {ID du SAMU qui engage le
-   *SMUR}.{ID du DRM}.P{numéro d’ordre chronologique} :
-   *fr.health.samu690.DRFR15DDXAAJJJ00001.P01
+   * SMUR}.{ID du DRM}.P{numéro d’ordre chronologique} :
+   * fr.health.samu690.DRFR15DDXAAJJJ00001.P01
    * @return patientId
    **/
   @JsonProperty(JSON_PROPERTY_PATIENT_ID)
@@ -158,7 +158,7 @@ public class Patient {
 
   /**
    * Sexe du patient, suivant le libellé court de la nomenclature
-   *NOS-NOMENC_SEXE
+   * NOS-NOMENC_SEXE
    * @return sex
    **/
   @JsonProperty(JSON_PROPERTY_SEX)

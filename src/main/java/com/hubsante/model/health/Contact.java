@@ -152,7 +152,7 @@ public class Contact {
 
   /**
    * A valoriser avec  l&#39;origine du canal établi : PERSONNE, APPLICATION,
-   *DAU, BAU, DEFIBRILLATEUR, ECALL
+   * DAU, BAU, DEFIBRILLATEUR, ECALL
    * @return channel
    **/
   @JsonProperty(JSON_PROPERTY_CHANNEL)
@@ -199,7 +199,7 @@ public class Contact {
 
   /**
    * A valoriser avec la valeur de l&#39;URI utilisée. Le format attendu pour un
-   *numéro de téléphone est le suivant : +{indicatif pays}{numéro de téléphone}
+   * numéro de téléphone est le suivant : +{indicatif pays}{numéro de téléphone}
    * @return detail
    **/
   @JsonProperty(JSON_PROPERTY_DETAIL)

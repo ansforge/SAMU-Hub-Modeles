@@ -75,13 +75,13 @@ public class DocumentLink implements com.hubsante.model.edxl.UseCaseWithCaseId {
 
   /**
    * Identifiant partagé du dossier, généré une seule fois par le système du
-   *partenaire qui recoit la primo-demande de secours (créateur du dossier).  Il
-   *est valorisé comme suit lors de sa création :
-   *{pays}.{domaine}.{organisation}.{senderCaseId}  Il doit pouvoir être généré
-   *de façon décentralisée et ne présenter aucune ambiguïté.  Il doit être
-   *unique dans l&#39;ensemble des systèmes : le numéro de dossier fourni par
-   *celui qui génère l&#39;identifiant partagé doit donc être un numéro unique
-   *dans son système.
+   * partenaire qui recoit la primo-demande de secours (créateur du dossier).
+   * Il est valorisé comme suit lors de sa création :
+   * {pays}.{domaine}.{organisation}.{senderCaseId}  Il doit pouvoir être généré
+   * de façon décentralisée et ne présenter aucune ambiguïté.  Il doit être
+   * unique dans l&#39;ensemble des systèmes : le numéro de dossier fourni par
+   * celui qui génère l&#39;identifiant partagé doit donc être un numéro unique
+   * dans son système.
    * @return caseId
    **/
   @JsonProperty(JSON_PROPERTY_CASE_ID)
@@ -105,7 +105,7 @@ public class DocumentLink implements com.hubsante.model.edxl.UseCaseWithCaseId {
 
   /**
    * Indique l&#39;identifiant partagé du patient auquel les documents sont
-   *rattachés
+   * rattachés
    * @return patientId
    **/
   @JsonProperty(JSON_PROPERTY_PATIENT_ID)
@@ -129,8 +129,8 @@ public class DocumentLink implements com.hubsante.model.edxl.UseCaseWithCaseId {
 
   /**
    * Code unitaire par bilan qui permet à l&#39;utilisateur qui reçoit ce lien
-   *d&#39;ouvrir le bilan lorsque celui ci ne nécessite pas une connexion
-   *nominative mais un code bilan
+   * d&#39;ouvrir le bilan lorsque celui ci ne nécessite pas une connexion
+   * nominative mais un code bilan
    * @return code
    **/
   @JsonProperty(JSON_PROPERTY_CODE)

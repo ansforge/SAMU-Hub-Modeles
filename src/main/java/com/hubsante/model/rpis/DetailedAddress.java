@@ -63,8 +63,8 @@ public class DetailedAddress {
 
   /**
    * Code INSEE de la commune actuelle sur la base du Code Officiel géographique
-   *en vigueur. Obligatoire si le nom de la commune est renseigné. Le Code INSEE
-   *peut également précisé le pays d&#39;intervention, si étranger.
+   * en vigueur. Obligatoire si le nom de la commune est renseigné. Le Code
+   * INSEE peut également précisé le pays d&#39;intervention, si étranger.
    * @return inseeCode
    **/
   @JsonProperty(JSON_PROPERTY_INSEE_CODE)

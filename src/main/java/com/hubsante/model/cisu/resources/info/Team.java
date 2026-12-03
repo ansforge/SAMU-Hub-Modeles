@@ -101,7 +101,7 @@ public class Team {
 
   /**
    * A valoriser avec le  niveau de médicalisation du vecteur. Cf. nomenclature
-   *associée
+   * associée
    * @return medicalLevel
    **/
   @JsonProperty(JSON_PROPERTY_MEDICAL_LEVEL)
@@ -125,7 +125,7 @@ public class Team {
 
   /**
    * A valoriser avec le nom de l&#39;équipe à bord du vecteur (celui communiqué
-   *par l&#39;organisation à laquelle l&#39;équipe appartient)
+   * par l&#39;organisation à laquelle l&#39;équipe appartient)
    * @return name
    **/
   @JsonProperty(JSON_PROPERTY_NAME)

@@ -126,7 +126,7 @@ public class Evaluation {
 
   /**
    * Thésaurus SFMU-FEDORU. A valoriser par un code de la nomenclature
-   *Diagnostic SMUR.
+   * Diagnostic SMUR.
    * @return mainDiagnosis
    **/
   @JsonProperty(JSON_PROPERTY_MAIN_DIAGNOSIS)

@@ -235,10 +235,10 @@ public class Resource {
 
   /**
    * A valoriser avec l&#39;identifiant partagé unique de la ressource engagée,
-   *normé comme suit : {orgID}.resource.{ID unique de la ressource partagée} OU
-   *- uniquement dans le cas où un ID unique de ressource ne peut pas être
-   *garanti par l&#39;organisation propriétaire :
-   *{orgID}.resource.{sendercaseId}.{n° d’ordre chronologique de la ressource}
+   * normé comme suit : {orgID}.resource.{ID unique de la ressource partagée} OU
+   * - uniquement dans le cas où un ID unique de ressource ne peut pas être
+   * garanti par l&#39;organisation propriétaire :
+   * {orgID}.resource.{sendercaseId}.{n° d’ordre chronologique de la ressource}
    * @return resourceId
    **/
   @JsonProperty(JSON_PROPERTY_RESOURCE_ID)
@@ -262,8 +262,8 @@ public class Resource {
 
   /**
    * Identifiant unique de l&#39;organisme :
-   *{pays}.{domaine}.{organisation}.{structure interne}*.{unité fonctionnelle}*
-   **données facultatives
+   * {pays}.{domaine}.{organisation}.{structure interne}*.{unité fonctionnelle}*
+   * *données facultatives
    * @return orgId
    **/
   @JsonProperty(JSON_PROPERTY_ORG_ID)
@@ -287,7 +287,7 @@ public class Resource {
 
   /**
    * Nom donné à la ressource par l&#39;organisme propriétaire.
-   *L&#39;immatriculation peut être utilisée dans le nom courant des véhicules.
+   * L&#39;immatriculation peut être utilisée dans le nom courant des véhicules.
    * @return name
    **/
   @JsonProperty(JSON_PROPERTY_NAME)

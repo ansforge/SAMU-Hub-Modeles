@@ -89,8 +89,8 @@ public class City {
 
   /**
    * A valoriser avec le code INSEE de la commune actuelle sur la base du Code
-   *Officiel géographique en vigueur.  La valeur du code INSEE est obligatoire
-   *dès que le nom de la commune est renseigné (city.name).
+   * Officiel géographique en vigueur.  La valeur du code INSEE est obligatoire
+   * dès que le nom de la commune est renseigné (city.name).
    * @return inseeCode
    **/
   @JsonProperty(JSON_PROPERTY_INSEE_CODE)
@@ -114,10 +114,10 @@ public class City {
 
   /**
    * Informations complémentaires permettant de préciser le quartier, lieu-dit,
-   *ancienne commune, … ou autre information aidant à préciser l&#39;adresse et
-   *notamment gérer les cas de communes fusionnées pour le système émetteur NB :
-   *dans tous les cas, la localisation GPS de la commune doit être fournie afin
-   *d&#39;éviter une trop forte ambiguïté.
+   * ancienne commune, … ou autre information aidant à préciser l&#39;adresse et
+   * notamment gérer les cas de communes fusionnées pour le système émetteur NB
+   * : dans tous les cas, la localisation GPS de la commune doit être fournie
+   * afin d&#39;éviter une trop forte ambiguïté.
    * @return detail
    **/
   @JsonProperty(JSON_PROPERTY_DETAIL)

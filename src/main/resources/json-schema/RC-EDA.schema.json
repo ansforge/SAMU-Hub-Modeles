@@ -542,7 +542,8 @@
                     "x-cols": 6,
                     "example": "example.json#/qualification/riskThreat/0/code",
                     "description": "A valoriser avec le code de la nomenclature associée",
-                    "pattern": "^R\\d{2}$"
+                    "pattern": "^R\\d{2}$",
+                    "x-nomenclature": "HubSante.risque"
                 },
                 "label": {
                     "type": "string",

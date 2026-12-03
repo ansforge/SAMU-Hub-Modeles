@@ -129,7 +129,7 @@ public class Contact {
 
   /**
    * A valoriser avec la valeur de l&#39;URI utilisée Le format attendu pour un
-   *numéro de téléphone est le suivant : +{indicatif pays}{numéro de téléphone}
+   * numéro de téléphone est le suivant : +{indicatif pays}{numéro de téléphone}
    * @return details
    **/
   @JsonProperty(JSON_PROPERTY_DETAILS)

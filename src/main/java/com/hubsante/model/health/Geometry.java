@@ -65,8 +65,8 @@ public class Geometry {
 
   /**
    * A valoriser avec le groupe date heure de renseignement des coordonnées du
-   *point clé de la localisation.  Permet de connaître la fraîcheur et donc la
-   *pertinence des informations pour intervenir.
+   * point clé de la localisation.  Permet de connaître la fraîcheur et donc la
+   * pertinence des informations pour intervenir.
    * @return datetime
    **/
   @JsonProperty(JSON_PROPERTY_DATETIME)
