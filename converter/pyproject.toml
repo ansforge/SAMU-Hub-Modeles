@@ -6,7 +6,7 @@ readme = "README.md"
 requires-python = ">=3.14"
 dependencies = [
     "flask>=3.1.2",
-    "pymongo==4.19.0",
+    "pymongo==4.20.1",
     "gunicorn>=23.0.0",
     "jsonpath-ng==1.16.0",
     "prometheus-flask-exporter>=0.23.2",
