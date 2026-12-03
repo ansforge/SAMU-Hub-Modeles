@@ -120,7 +120,8 @@ def output_schemas_yaml():
     # schema, perimeter, rootElement, package, customExtendPackage, customExtendClass, automaticGeneration, subschema
     # header, xmlns
     schemaMap = {'schemas': []}
-    for file in os.listdir('models'):
+    # Sorted: os.listdir order depends on the filesystem and made schemas.yaml order flip between CI runs
+    for file in sorted(os.listdir('models')):
         if file.endswith('.xlsx'):
             for sheet in pd.ExcelFile(f'./models/{file}').sheet_names:
                 if not sheet.startswith('#'):
