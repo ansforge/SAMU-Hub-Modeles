@@ -155,13 +155,13 @@ public class CreateCaseHealthUpdate
 
   /**
    * Identifiant partagé de l&#39;affaire/dossier, généré une seule fois par le
-   *système du partenaire qui recoit la primo-demande de secours (créateur du
-   *dossier).  Il est valorisé comme suit lors de sa création :
-   *{pays}.{domaine}.{organisation}.{senderCaseId}  Il doit pouvoir être généré
-   *de façon décentralisée et ne présenter aucune ambiguïté.  Il doit être
-   *unique dans l&#39;ensemble des systèmes : le numéro de dossier fourni par
-   *celui qui génère l&#39;identifiant partagé doit donc être un numéro unique
-   *dans son système.
+   * système du partenaire qui recoit la primo-demande de secours (créateur du
+   * dossier).  Il est valorisé comme suit lors de sa création :
+   * {pays}.{domaine}.{organisation}.{senderCaseId}  Il doit pouvoir être généré
+   * de façon décentralisée et ne présenter aucune ambiguïté.  Il doit être
+   * unique dans l&#39;ensemble des systèmes : le numéro de dossier fourni par
+   * celui qui génère l&#39;identifiant partagé doit donc être un numéro unique
+   * dans son système.
    * @return caseId
    **/
   @JsonProperty(JSON_PROPERTY_CASE_ID)
@@ -185,7 +185,7 @@ public class CreateCaseHealthUpdate
 
   /**
    * A valoriser avec le numéro du dossier dans le SI de l&#39;émetteur du
-   *message.
+   * message.
    * @return senderCaseId
    **/
   @JsonProperty(JSON_PROPERTY_SENDER_CASE_ID)
@@ -209,7 +209,7 @@ public class CreateCaseHealthUpdate
 
   /**
    * Sert à indiquer à quelle filière du CRRA destinataire le dossier doit être
-   *adressé/affiché, lorsque celle-ci est spécifique ou dédiée.
+   * adressé/affiché, lorsque celle-ci est spécifique ou dédiée.
    * @return perimeter
    **/
   @JsonProperty(JSON_PROPERTY_PERIMETER)
@@ -302,8 +302,8 @@ public class CreateCaseHealthUpdate
 
   /**
    * Attribut qui permet de transférer la prise en charge d&#39;un dossier à un
-   *autre CRAA A valoriser avec l&#39;identifiant de l&#39;organisation concerné
-   *(orgId &#x3D; {pays}.{domaine}.{organisation})
+   * autre CRAA A valoriser avec l&#39;identifiant de l&#39;organisation
+   * concerné (orgId &#x3D; {pays}.{domaine}.{organisation})
    * @return owner
    **/
   @JsonProperty(JSON_PROPERTY_OWNER)
@@ -445,8 +445,8 @@ public class CreateCaseHealthUpdate
 
   /**
    * Champ libre qui permet de concaténer en une seule note toutes les autres
-   *valeurs modifiées dans le dossier, ne figurant pas de manière structurée
-   *dans le RS-EDA-MAJ.
+   * valeurs modifiées dans le dossier, ne figurant pas de manière structurée
+   * dans le RS-EDA-MAJ.
    * @return freetext
    **/
   @JsonProperty(JSON_PROPERTY_FREETEXT)

@@ -272,7 +272,7 @@ public class Decision {
 
   /**
    * A valoriser avec l&#39;ID partagé du patient concerné par la décision, à
-   *chaque fois que la décision est liée à un patient dans le système émetteur
+   * chaque fois que la décision est liée à un patient dans le système émetteur
    * @return patientId
    **/
   @JsonProperty(JSON_PROPERTY_PATIENT_ID)
@@ -296,7 +296,7 @@ public class Decision {
 
   /**
    * A valoriser avec le groupe date heure de création de la décision.
-   *L&#39;indicateur de fuseau horaire Z ne doit pas être utilisé.
+   * L&#39;indicateur de fuseau horaire Z ne doit pas être utilisé.
    * @return creation
    **/
   @JsonProperty(JSON_PROPERTY_CREATION)
@@ -366,8 +366,8 @@ public class Decision {
 
   /**
    * A valoriser avec le type de ressource souhaitée ou engagée (cf.nomenclature
-   *associée) - en fonction du type de décision. A fournir obligatoirement pour
-   *une décision d&#39;intervention ou de transport/orientation.
+   * associée) - en fonction du type de décision. A fournir obligatoirement pour
+   * une décision d&#39;intervention ou de transport/orientation.
    * @return resourceType
    **/
   @JsonProperty(JSON_PROPERTY_RESOURCE_TYPE)
@@ -391,8 +391,8 @@ public class Decision {
 
   /**
    * A valoriser obligatoirement en cas de décision de transport, pour indiquer
-   *si ce dernier est médicalisé. True &#x3D; transport médicalisé False &#x3D;
-   *transport non médicalisé
+   * si ce dernier est médicalisé. True &#x3D; transport médicalisé False &#x3D;
+   * transport non médicalisé
    * @return medicalTransport
    **/
   @JsonProperty(JSON_PROPERTY_MEDICAL_TRANSPORT)
@@ -416,7 +416,7 @@ public class Decision {
 
   /**
    * Indique le type de destination en cas de décision d&#39;orientation (cf.
-   *nomenclature associée)
+   * nomenclature associée)
    * @return orientationType
    **/
   @JsonProperty(JSON_PROPERTY_ORIENTATION_TYPE)

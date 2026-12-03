@@ -76,9 +76,10 @@ public class CallTaker {
 
   /**
    * Décrit la structure ou le service à laquelle est rattachée l&#39;agent (en
-   *fonction du niveau de précision disponible). Se référer au DSF pour la
-   *structure normée des organisations. Le format est le suivant
-   *{pays}.{domaine}.{organisation}.{structure interne}*.{unité fonctionnelle}*.
+   * fonction du niveau de précision disponible). Se référer au DSF pour la
+   * structure normée des organisations. Le format est le suivant
+   * {pays}.{domaine}.{organisation}.{structure interne}*.{unité
+   * fonctionnelle}*.
    * @return organization
    **/
   @JsonProperty(JSON_PROPERTY_ORGANIZATION)
@@ -125,7 +126,7 @@ public class CallTaker {
 
   /**
    * Décrit le rôle de l&#39;agent au sein du service selon la nomenclature
-   *PERSO (nomenclature SI-SAMU)
+   * PERSO (nomenclature SI-SAMU)
    * @return role
    **/
   @JsonProperty(JSON_PROPERTY_ROLE)
@@ -172,7 +173,7 @@ public class CallTaker {
 
   /**
    * Identifiant unique de l&#39;opérateur ayant traité l&#39;alerte (peut être
-   *un identifiant technique, un numéro de carte CPS etc)
+   * un identifiant technique, un numéro de carte CPS etc)
    * @return calltakerId
    **/
   @JsonProperty(JSON_PROPERTY_CALLTAKER_ID)

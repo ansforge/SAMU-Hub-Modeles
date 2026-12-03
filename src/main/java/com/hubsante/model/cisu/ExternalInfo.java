@@ -167,8 +167,8 @@ public class ExternalInfo {
 
   /**
    * A valoriser avec la définition du type d&#39;objet dans le système  Exemple
-   *: SIG NexSIS / OSM ont plusieurs types de données (EGA, POI, tronçon de
-   *route, …)
+   * : SIG NexSIS / OSM ont plusieurs types de données (EGA, POI, tronçon de
+   * route, …)
    * @return type
    **/
   @JsonProperty(JSON_PROPERTY_TYPE)

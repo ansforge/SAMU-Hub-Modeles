@@ -66,8 +66,8 @@ public class Team {
 
   /**
    * Permet d&#39;identifier si un médecin compose l&#39;équipe. Cette donnée
-   *peut être automatiquement déduite, dès que le nom et prénom du médecin est
-   *saisi sur la tablette.
+   * peut être automatiquement déduite, dès que le nom et prénom du médecin est
+   * saisi sur la tablette.
    * @return doctor
    **/
   @JsonProperty(JSON_PROPERTY_DOCTOR)
@@ -91,8 +91,8 @@ public class Team {
 
   /**
    * Permet d&#39;identifier si un infirmier compose l&#39;équipe. Cette donnée
-   *peut être automatiquement déduite, dès que le nom et prénom de
-   *l&#39;infirmier est saisi sur la tablette.
+   * peut être automatiquement déduite, dès que le nom et prénom de
+   * l&#39;infirmier est saisi sur la tablette.
    * @return nurse
    **/
   @JsonProperty(JSON_PROPERTY_NURSE)
@@ -116,8 +116,8 @@ public class Team {
 
   /**
    * Permet d&#39;identifier si un ambulancier compose l&#39;équipe. Cette
-   *donnée peut être automatiquement déduite, dès que le nom et prénom de
-   *l&#39;ambulancier est saisi sur la tablette.
+   * donnée peut être automatiquement déduite, dès que le nom et prénom de
+   * l&#39;ambulancier est saisi sur la tablette.
    * @return driver
    **/
   @JsonProperty(JSON_PROPERTY_DRIVER)

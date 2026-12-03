@@ -66,7 +66,7 @@ public class Highway {
 
   /**
    * A valoriser avec le nom de l&#39;autoroute, de la voie ferrée ou voie
-   *navigable.
+   * navigable.
    * @return name
    **/
   @JsonProperty(JSON_PROPERTY_NAME)
@@ -90,7 +90,7 @@ public class Highway {
 
   /**
    * A valoriser avec le point kilométrique de l&#39;autoroute, de la voie
-   *ferrée ou voie navigable.
+   * ferrée ou voie navigable.
    * @return pk
    **/
   @JsonProperty(JSON_PROPERTY_PK)

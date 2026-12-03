@@ -162,9 +162,9 @@ public class PatientDetail {
 
   /**
    * A valoriser avec l&#39;age du patient. Au format \&quot;Durée\&quot; de la
-   *norme ISO 8601 (https://fr.wikipedia.org/wiki/ISO_8601#Dur%C3%A9e) et en
-   *n&#39;utilisant qu&#39;une seule unité de durée (années, mois, semaines ou
-   *jours)
+   * norme ISO 8601 (https://fr.wikipedia.org/wiki/ISO_8601#Dur%C3%A9e) et en
+   * n&#39;utilisant qu&#39;une seule unité de durée (années, mois, semaines ou
+   * jours)
    * @return age
    **/
   @JsonProperty(JSON_PROPERTY_AGE)
@@ -211,8 +211,8 @@ public class PatientDetail {
 
   /**
    * Texte libre  pour décrire les antécédents du patient.  Si ce n&#39;est pas
-   *géré de manière structurés : à afficher dans une note liée au patient en
-   *réception.
+   * géré de manière structurés : à afficher dans une note liée au patient en
+   * réception.
    * @return medicalHistory
    **/
   @JsonProperty(JSON_PROPERTY_MEDICAL_HISTORY)
@@ -236,8 +236,8 @@ public class PatientDetail {
 
   /**
    * Texte libre  pour décrire les traitements du patient. Si ce n&#39;est pas
-   *géré de manière structurés : à afficher dans une note liée au patient en
-   *réception.
+   * géré de manière structurés : à afficher dans une note liée au patient en
+   * réception.
    * @return treatment
    **/
   @JsonProperty(JSON_PROPERTY_TREATMENT)

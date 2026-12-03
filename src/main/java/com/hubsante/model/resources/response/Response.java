@@ -187,7 +187,7 @@ public class Response {
 
   /**
    * A valoriser avec la réponse apportée. Cf Nomenclature associée ACCEPTEE,
-   *REFUSEE, PARTIELLE, DIFFEREE
+   * REFUSEE, PARTIELLE, DIFFEREE
    * @return answer
    **/
   @JsonProperty(JSON_PROPERTY_ANSWER)
@@ -211,10 +211,10 @@ public class Response {
 
   /**
    * A valoriser avec le délai de réponse auquel s&#39;engage l&#39;expéditeur
-   *(cf. nomenclature)  Cas particulier : en cas de réponse
-   *\&quot;Partielle\&quot; car le délai souhaité ne peut pas être respecté,  à
-   *valoriser obligatoirement avec le délai de réponse maximum auquel
-   *s&#39;engage l&#39;expéditeur de la réponse,
+   * (cf. nomenclature)  Cas particulier : en cas de réponse
+   * \&quot;Partielle\&quot; car le délai souhaité ne peut pas être respecté,  à
+   * valoriser obligatoirement avec le délai de réponse maximum auquel
+   * s&#39;engage l&#39;expéditeur de la réponse,
    * @return deadline
    **/
   @JsonProperty(JSON_PROPERTY_DEADLINE)
@@ -238,7 +238,7 @@ public class Response {
 
   /**
    * Commentaire libre permettant d&#39;apporter toutes précisions utiles à la
-   *réponse. Le motif de refus est notifié dans ce champ.
+   * réponse. Le motif de refus est notifié dans ce champ.
    * @return freetext
    **/
   @JsonProperty(JSON_PROPERTY_FREETEXT)

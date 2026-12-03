@@ -94,7 +94,7 @@ public class Location {
 
   /**
    * Finess géographique et juridique de l’établissement de santé.  A renseigner
-   *uniquement si l&#39;intervention a lieu dans un établissement de santé.
+   * uniquement si l&#39;intervention a lieu dans un établissement de santé.
    * @return finessGeo
    **/
   @JsonProperty(JSON_PROPERTY_FINESS_GEO)
@@ -118,7 +118,7 @@ public class Location {
 
   /**
    * Unité fonctionnelle de l&#39;établissement de santé.  A renseigner
-   *uniquement si l&#39;intervention a lieu dans un établissement de santé.
+   * uniquement si l&#39;intervention a lieu dans un établissement de santé.
    * @return service
    **/
   @JsonProperty(JSON_PROPERTY_SERVICE)

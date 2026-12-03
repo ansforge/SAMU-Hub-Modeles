@@ -132,8 +132,8 @@ public class Patient {
 
   /**
    * Identifiant unique du patient.  A valoriser par {ID du SAMU qui engage le
-   *SMUR}.{ID du DRM}.P{numéro d’ordre chronologique} :
-   *fr.health.samu690.DRFR15DDXAAJJJ00001.P01
+   * SMUR}.{ID du DRM}.P{numéro d’ordre chronologique} :
+   * fr.health.samu690.DRFR15DDXAAJJJ00001.P01
    * @return patientId
    **/
   @JsonProperty(JSON_PROPERTY_PATIENT_ID)
@@ -249,7 +249,7 @@ public class Patient {
 
   /**
    * La date de naissance n&#39;est pas tout le temps connu, cette donnée permet
-   *d&#39;indiquer un âge entier.
+   * d&#39;indiquer un âge entier.
    * @return age
    **/
   @JsonProperty(JSON_PROPERTY_AGE)
@@ -273,7 +273,7 @@ public class Patient {
 
   /**
    * Sexe du patient, suivant le libellé court de la nomenclature
-   *SI-SAMU-NOMENC_SEXE
+   * SI-SAMU-NOMENC_SEXE
    * @return sex
    **/
   @JsonProperty(JSON_PROPERTY_SEX)

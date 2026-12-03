@@ -86,7 +86,7 @@ public class Event {
 
   /**
    * Numéro du SAMU régulant la mission SMUR.  A valoriser par fr.health.samuXXX
-   *:  {pays}.{domaine}.{organisation}
+   * :  {pays}.{domaine}.{organisation}
    * @return orgId
    **/
   @JsonProperty(JSON_PROPERTY_ORG_ID)
@@ -110,15 +110,15 @@ public class Event {
 
   /**
    * Numéro du dossier SAMU à l’origine de la mission SMUR A valoriser par
-   *DRFR15DDXAAJJJ00000 :  - DR &#x3D; désignation d&#39;un dossier sous forme
-   *abrégée, - FR : désigne le pays (FR &#x3D; France), - 15 : désigne le fait
-   *que le dossier a été pris en charge par un SAMU / SAS, - DD : désigne le
-   *département où est situé le SAMU / SAS qui a traité le dossier, - X : lettre
-   *désignant le SAMU / SAS en cas de pluralité de SAMU / SAS sur le même
-   *département ou le troisième chiffre des DOM, - AA : année durant laquelle
-   *l’appel a été créé, - JJJ : désigne le jour de l&#39;année (de 1j à
-   *365j),\\par - 00000 : numéro d’ordre chronologique du dossier dans la
-   *journée de référence ci-dessus.
+   * DRFR15DDXAAJJJ00000 :  - DR &#x3D; désignation d&#39;un dossier sous forme
+   * abrégée, - FR : désigne le pays (FR &#x3D; France), - 15 : désigne le fait
+   * que le dossier a été pris en charge par un SAMU / SAS, - DD : désigne le
+   * département où est situé le SAMU / SAS qui a traité le dossier, - X :
+   * lettre désignant le SAMU / SAS en cas de pluralité de SAMU / SAS sur le
+   * même département ou le troisième chiffre des DOM, - AA : année durant
+   * laquelle l’appel a été créé, - JJJ : désigne le jour de l&#39;année (de 1j
+   * à 365j),\\par - 00000 : numéro d’ordre chronologique du dossier dans la
+   * journée de référence ci-dessus.
    * @return senderCaseId
    **/
   @JsonProperty(JSON_PROPERTY_SENDER_CASE_ID)
@@ -234,7 +234,7 @@ public class Event {
 
   /**
    * 9 &#x3D; Antenne SMUR, 0 &#x3D; SMUR général, 1 &#x3D; SMUR pédiatrique, 2
-   *&#x3D; SMUR neonatal
+   * &#x3D; SMUR neonatal
    * @return ressourceStructure
    **/
   @JsonProperty(JSON_PROPERTY_RESSOURCE_STRUCTURE)

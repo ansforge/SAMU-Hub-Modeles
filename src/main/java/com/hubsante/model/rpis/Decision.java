@@ -361,7 +361,7 @@ public class Decision {
 
   /**
    * Précise le type de moyen engagé dans l&#39;intervention (SMUR, TSU, HOSPIT,
-   *etc.).  A valoriser par un code de la nomenclature SI-SAMU-TYPE_MOYEN.
+   * etc.).  A valoriser par un code de la nomenclature SI-SAMU-TYPE_MOYEN.
    * @return resourceType
    **/
   @JsonProperty(JSON_PROPERTY_RESOURCE_TYPE)
@@ -385,8 +385,8 @@ public class Decision {
 
   /**
    * Précise le type de véhicule terrestre / aérien / maritime engagé dans
-   *l&#39;intervention. A valoriser par un code de la nomenclature
-   *SI-SAMU-TYPE_VECTEUR.
+   * l&#39;intervention. A valoriser par un code de la nomenclature
+   * SI-SAMU-TYPE_VECTEUR.
    * @return vehicleType
    **/
   @JsonProperty(JSON_PROPERTY_VEHICLE_TYPE)
@@ -410,7 +410,7 @@ public class Decision {
 
   /**
    * Type d’équipe (médical, paramédicale, secouriste). A valoriser par un code
-   *de la nomenclature SI-SAMU-NIVSOIN.
+   * de la nomenclature SI-SAMU-NIVSOIN.
    * @return medicalLevel
    **/
   @JsonProperty(JSON_PROPERTY_MEDICAL_LEVEL)

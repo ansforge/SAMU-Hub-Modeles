@@ -104,7 +104,7 @@ public class ExternalLocationId {
 
   /**
    * A valoriser avec le type de l&#39;identifiant fourni. Cf nomenclature
-   *associée.
+   * associée.
    * @return source
    **/
   @JsonProperty(JSON_PROPERTY_SOURCE)

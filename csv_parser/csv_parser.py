@@ -249,6 +249,9 @@ def run(sheet, name, version, perimeter_filter, model_type, filepath):
             if not first_codeandlabel_properties:
                 for i in range(1, 3):
                     first_codeandlabel_properties.append(df.loc[index + i].to_dict())
+                if df.loc[index + 1, 'Balise'] == 'code':
+                    df.loc[index + 1, 'Nomenclature'] = row['Nomenclature']
+                    df.loc[index, 'Nomenclature'] = 'nan'
             # Otherwise, we add the children of the first codeAndLabel to the current codeAndLabel
             else:
                 for i in range(1, 3):

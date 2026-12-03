@@ -108,7 +108,7 @@ public class Redactor {
 
   /**
    * A valoriser avec le prénom et le nom du rédacteur, un numéro RPPS, un
-   *matricule, etc.
+   * matricule, etc.
    * @return label
    **/
   @JsonProperty(JSON_PROPERTY_LABEL)
@@ -132,7 +132,7 @@ public class Redactor {
 
   /**
    * A valoriser avec le rôle du rédacteur du bilan (ex. médecin, infirmier,
-   *ambulancier).
+   * ambulancier).
    * @return role
    **/
   @JsonProperty(JSON_PROPERTY_ROLE)

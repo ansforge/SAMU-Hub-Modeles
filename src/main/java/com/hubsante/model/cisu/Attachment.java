@@ -77,7 +77,7 @@ public class Attachment {
 
   /**
    * Décrit la ressource en précisant le type et le contenu, tels que «carte» ou
-   *«photo»
+   * «photo»
    * @return description
    **/
   @JsonProperty(JSON_PROPERTY_DESCRIPTION)
@@ -101,7 +101,7 @@ public class Attachment {
 
   /**
    * L&#39;identifiant du type MIME de contenu et sous-type décrivant la
-   *ressource
+   * ressource
    * @return mimeType
    **/
   @JsonProperty(JSON_PROPERTY_MIME_TYPE)
@@ -148,9 +148,9 @@ public class Attachment {
 
   /**
    * Une URI, généralement une URL, qui permet d&#39;atteindre la ressource sur
-   *Internet ou sur un réseau privé Nous suggérons d&#39;employer le format
-   *suivant de regex
-   *(https?|ftp|file)://([a-zA-Z0-9_-]+(\\.[a-zA-Z0-9_-]+)*)(/[a-zA-Z0-9_\\-\\.]*)*_/?(\\?[^\\s]*)?
+   * Internet ou sur un réseau privé Nous suggérons d&#39;employer le format
+   * suivant de regex
+   * (https?|ftp|file)://([a-zA-Z0-9_-]+(\\.[a-zA-Z0-9_-]+)*)(/[a-zA-Z0-9_\\-\\.]*)*_/?(\\?[^\\s]*)?
    * @return URI
    **/
   @JsonProperty(JSON_PROPERTY_U_R_I)
@@ -174,8 +174,8 @@ public class Attachment {
 
   /**
    * Peut être utilisé à la place de l&#39;élément &#39;URI&#39; pour envoyer la
-   *ressource encodée en base64 pour éviter des problèmes de transcodage (sur
-   *des double quotes qui casseraient le message, …)
+   * ressource encodée en base64 pour éviter des problèmes de transcodage (sur
+   * des double quotes qui casseraient le message, …)
    * @return derefURI
    **/
   @JsonProperty(JSON_PROPERTY_DEREF_U_R_I)
@@ -199,7 +199,7 @@ public class Attachment {
 
   /**
    * Hash de la ressource pour confirmer la réception de la bonne ressource La
-   *ressource est hashée avec le protocole SHA-256
+   * ressource est hashée avec le protocole SHA-256
    * @return digest
    **/
   @JsonProperty(JSON_PROPERTY_DIGEST)

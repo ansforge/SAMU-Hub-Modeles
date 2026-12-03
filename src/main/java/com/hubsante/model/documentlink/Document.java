@@ -63,7 +63,7 @@ public class Document {
 
   /**
    * Informe l&#39;utilisateur du type de document que le lien URL permet
-   *d&#39;ouvrir
+   * d&#39;ouvrir
    * @return documentType
    **/
   @JsonProperty(JSON_PROPERTY_DOCUMENT_TYPE)
@@ -87,7 +87,7 @@ public class Document {
 
   /**
    * URL qui permet à l&#39;utilisateur du LRM d&#39;ouvrir le type de document
-   *précisé dans le champ précédent
+   * précisé dans le champ précédent
    * @return url
    **/
   @JsonProperty(JSON_PROPERTY_URL)

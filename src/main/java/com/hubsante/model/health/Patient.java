@@ -79,11 +79,11 @@ public class Patient {
 
   /**
    * Identifiant partagé du patient, généré une seule fois par le système du
-   *partenaire qui créé le patient. Il est valorisé comme suit lors de sa
-   *création :  {OrgId émetteur}.patient.{n°patient unique dans le système
-   *émetteur}  OU, si un n°patient unique n&#39;existe pas dans le système
-   *émetteur : {ID émetteur}.{senderCaseId}.patient.{numéro d’ordre
-   *chronologique au dossier}
+   * partenaire qui créé le patient. Il est valorisé comme suit lors de sa
+   * création :  {OrgId émetteur}.patient.{n°patient unique dans le système
+   * émetteur}  OU, si un n°patient unique n&#39;existe pas dans le système
+   * émetteur : {ID émetteur}.{senderCaseId}.patient.{numéro d’ordre
+   * chronologique au dossier}
    * @return patientId
    **/
   @JsonProperty(JSON_PROPERTY_PATIENT_ID)

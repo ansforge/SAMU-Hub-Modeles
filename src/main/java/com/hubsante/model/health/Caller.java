@@ -661,7 +661,7 @@ public class Caller {
 
   /**
    * A valoriser avec la langue parlée par le requérant.  cf.nomenclature
-   *associée.
+   * associée.
    * @return language
    **/
   @JsonProperty(JSON_PROPERTY_LANGUAGE)
@@ -709,7 +709,7 @@ public class Caller {
 
   /**
    * A valoriser avec la nature des éventuelles difficultés de communication
-   *rencontrées par le requérant.  cf.nomenclature associée.
+   * rencontrées par le requérant.  cf.nomenclature associée.
    * @return communication
    **/
   @JsonProperty(JSON_PROPERTY_COMMUNICATION)
@@ -733,7 +733,7 @@ public class Caller {
 
   /**
    * Champ libre qui permet de compléter les informations spécifiquement liées
-   *au requérant.
+   * au requérant.
    * @return freetext
    **/
   @JsonProperty(JSON_PROPERTY_FREETEXT)

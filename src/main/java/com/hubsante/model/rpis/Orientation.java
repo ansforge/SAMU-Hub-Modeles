@@ -69,9 +69,9 @@ public class Orientation {
 
   /**
    * Indique si le patient est transporté ou non (Sans transport associé / avec
-   *transport associé).  A valoriser par un code de la nomenclature SI
-   *SAMU-NOMENC_DEVENIR_PAT. Si le type d&#39;orientation est sans transport
-   *associé, les objets Destination et Transport sont facultatifs.
+   * transport associé).  A valoriser par un code de la nomenclature SI
+   * SAMU-NOMENC_DEVENIR_PAT. Si le type d&#39;orientation est sans transport
+   * associé, les objets Destination et Transport sont facultatifs.
    * @return type
    **/
   @JsonProperty(JSON_PROPERTY_TYPE)

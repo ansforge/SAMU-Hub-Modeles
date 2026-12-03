@@ -213,9 +213,9 @@ public class Appointment {
 
   /**
    * Un identifiant technique unique par RDV est transmis.   Cet identifiant est
-   *défini par la plateforme numérique SAS et peut prendre la forme d’un UUID
-   *par exemple.  La solution éditeur devra s’appuyer sur cet ID pour la gestion
-   *des requêtes de mises à jour.
+   * défini par la plateforme numérique SAS et peut prendre la forme d’un UUID
+   * par exemple.  La solution éditeur devra s’appuyer sur cet ID pour la
+   * gestion des requêtes de mises à jour.
    * @return appointmentId
    **/
   @JsonProperty(JSON_PROPERTY_APPOINTMENT_ID)

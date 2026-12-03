@@ -86,7 +86,7 @@ public class Point {
 
   /**
    * Attribut qui permet de préciser si les coordonnées fournies proviennent du
-   *dispositif AML (Advanced Mobile Location) - TRUE - ou non - FALSE.
+   * dispositif AML (Advanced Mobile Location) - TRUE - ou non - FALSE.
    * @return isAml
    **/
   @JsonProperty(JSON_PROPERTY_IS_AML)

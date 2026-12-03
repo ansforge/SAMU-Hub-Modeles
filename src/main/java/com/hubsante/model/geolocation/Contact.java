@@ -97,7 +97,7 @@ public class Contact {
 
   /**
    * Type de contact, voir énumération associée 1. PMRADD (si RFGI
-   *disponible) 2. PHNADD pour téléphonie
+   * disponible) 2. PHNADD pour téléphonie
    * @return type
    **/
   @JsonProperty(JSON_PROPERTY_TYPE)

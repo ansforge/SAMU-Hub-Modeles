@@ -200,13 +200,13 @@ public class CreateCaseHealth
 
   /**
    * Identifiant partagé de l&#39;affaire/dossier, généré une seule fois par le
-   *système du partenaire qui recoit la primo-demande de secours (créateur du
-   *dossier).  Il est valorisé comme suit lors de sa création :
-   *{pays}.{domaine}.{organisation}.{senderCaseId}  Il doit pouvoir être généré
-   *de façon décentralisée et ne présenter aucune ambiguïté.  Il doit être
-   *unique dans l&#39;ensemble des systèmes : le numéro de dossier fourni par
-   *celui qui génère l&#39;identifiant partagé doit donc être un numéro unique
-   *dans son système.
+   * système du partenaire qui recoit la primo-demande de secours (créateur du
+   * dossier).  Il est valorisé comme suit lors de sa création :
+   * {pays}.{domaine}.{organisation}.{senderCaseId}  Il doit pouvoir être généré
+   * de façon décentralisée et ne présenter aucune ambiguïté.  Il doit être
+   * unique dans l&#39;ensemble des systèmes : le numéro de dossier fourni par
+   * celui qui génère l&#39;identifiant partagé doit donc être un numéro unique
+   * dans son système.
    * @return caseId
    **/
   @JsonProperty(JSON_PROPERTY_CASE_ID)
@@ -230,7 +230,7 @@ public class CreateCaseHealth
 
   /**
    * A valoriser avec le numéro du dossier dans le SI de l&#39;émetteur du
-   *message.
+   * message.
    * @return senderCaseId
    **/
   @JsonProperty(JSON_PROPERTY_SENDER_CASE_ID)
@@ -254,12 +254,12 @@ public class CreateCaseHealth
 
   /**
    * A valoriser avec le groupe date heure de création du dossier/affaire.
-   *Spécificité 15-18 : A valoriser avec le groupe date heure de début de
-   *partage lié à la création de l&#39;affaire (et donc de génération du
-   *caseId).  Lors de l&#39;ajout d&#39;une nouvelle alerte, la valeur de ce
-   *champ ne doit pas être modifiée.   L&#39;indicateur de fuseau horaire Z ne
-   *doit pas être utilisé. Il doit être renseigné à la fin du processus de la
-   *création de la première alerte.
+   * Spécificité 15-18 : A valoriser avec le groupe date heure de début de
+   * partage lié à la création de l&#39;affaire (et donc de génération du
+   * caseId).  Lors de l&#39;ajout d&#39;une nouvelle alerte, la valeur de ce
+   * champ ne doit pas être modifiée.   L&#39;indicateur de fuseau horaire Z ne
+   * doit pas être utilisé. Il doit être renseigné à la fin du processus de la
+   * création de la première alerte.
    * @return creation
    **/
   @JsonProperty(JSON_PROPERTY_CREATION)
@@ -283,7 +283,7 @@ public class CreateCaseHealth
 
   /**
    * Sert à indiquer à quelle filière du CRRA destinataire le dossier doit être
-   *adressé/affiché, lorsque celle-ci est spécifique ou dédiée.
+   * adressé/affiché, lorsque celle-ci est spécifique ou dédiée.
    * @return perimeter
    **/
   @JsonProperty(JSON_PROPERTY_PERIMETER)
@@ -308,7 +308,7 @@ public class CreateCaseHealth
 
   /**
    * A valoriser en indiquant s&#39;il s&#39;agit d&#39;un dossier dit primaire
-   *(première intervention urgente) ou secondaire (par exemple TIH)
+   * (première intervention urgente) ou secondaire (par exemple TIH)
    * @return interventionType
    **/
   @JsonProperty(JSON_PROPERTY_INTERVENTION_TYPE)
@@ -401,8 +401,8 @@ public class CreateCaseHealth
 
   /**
    * Attribut qui permet de transférer la prise en charge d&#39;un dossier à un
-   *autre CRAA A valoriser avec l&#39;identifiant de l&#39;organisation concerné
-   *(orgId &#x3D; {pays}.{domaine}.{organisation})
+   * autre CRAA A valoriser avec l&#39;identifiant de l&#39;organisation
+   * concerné (orgId &#x3D; {pays}.{domaine}.{organisation})
    * @return owner
    **/
   @JsonProperty(JSON_PROPERTY_OWNER)
