@@ -21,7 +21,7 @@ _RC_RI_CASE_ID = "fr.health.samu800.DRFR158002421400215"
 _OTHER_RC_RI_CASE_ID = "fr.health.samu800.OTHERUNRELATEDCASE"
 _DIST_ID_A = "fr.health.samu800.abc123"
 _DIST_ID_B = "fr.health.samu800.def456"
-_RC_RI_TYPES = ["ResourcesInfoCisuWrapper", "resourcesInfoCisu"]
+_RC_RI_TYPE = "resourcesInfoCisu"
 _RC_RI_PAYLOAD = json.load(
     Path("tests/fixtures/RC-RI/sample_rc_ri_payload.json").open()
 )
@@ -30,11 +30,11 @@ _RS_RI_CASE_ID = "fr.health.samu440.DRFR154402413800236"
 _OTHER_RS_RI_CASE_ID = "fr.health.samu440.OTHERUNRELATEDCASE"
 _RS_SR_RESOURCE_ID_1 = "fr.fire.sis076.cgo-076.resource.VLM1"
 _RS_SR_RESOURCE_ID_2 = "fr.fire.sis076.cgo-076.resource.VLM2"
-_RS_RI_TYPES = ["ResourcesInfoWrapper", "resourcesInfo"]
+_RS_RI_TYPE = "resourcesInfo"
 _RS_RI_PAYLOAD = json.load(
     Path("tests/fixtures/RS-RI/sample_rs_ri_payload.json").open()
 )
-_RS_SR_TYPES = ["ResourcesStatusWrapper", "resourcesStatus"]
+_RS_SR_TYPE = "resourcesStatus"
 _RS_SR_PAYLOAD = json.load(
     Path("tests/fixtures/RS-SR/sample_rs_sr_payload.json").open()
 )
@@ -111,7 +111,7 @@ class TestGetLastRcRiByCaseId:
         arrived_at = datetime(2024, 8, 1, 14, 0, 0)
         real_db["messages"].insert_one(
             {
-                "type": "ResourcesInfoCisuWrapper",
+                "type": "resourcesInfoCisu",
                 "arrivedAt": arrived_at,
                 "payload": _RC_RI_PAYLOAD,
             }
@@ -121,7 +121,7 @@ class TestGetLastRcRiByCaseId:
 
         assert result is not None
         assert isinstance(result, PersistedMessage)
-        assert result.message_type == "ResourcesInfoCisuWrapper"
+        assert result.message_type == "resourcesInfoCisu"
         assert result.arrived_at == arrived_at
         assert result.payload == _RC_RI_PAYLOAD
 
@@ -129,7 +129,7 @@ class TestGetLastRcRiByCaseId:
         """Should return None when no RC-RI document exists for the given caseId."""
         real_db["messages"].insert_one(
             {
-                "type": "ResourcesInfoCisuWrapper",
+                "type": "resourcesInfoCisu",
                 "arrivedAt": datetime(2024, 8, 1),
                 "payload": _make_rc_ri_payload(
                     _OTHER_RC_RI_CASE_ID
@@ -145,12 +145,12 @@ class TestGetLastRcRiByCaseId:
         real_db["messages"].insert_many(
             [
                 {
-                    "type": "ResourcesInfoCisuWrapper",
+                    "type": "resourcesInfoCisu",
                     "arrivedAt": datetime(2024, 1, 1),
                     "payload": _RC_RI_PAYLOAD,
                 },
                 {
-                    "type": "ResourcesInfoCisuWrapper",
+                    "type": "resourcesInfoCisu",
                     "arrivedAt": datetime(2024, 8, 1),  # le plus récent
                     "payload": _RC_RI_PAYLOAD,
                 },
@@ -162,10 +162,10 @@ class TestGetLastRcRiByCaseId:
         assert result.arrived_at == datetime(2024, 8, 1)
 
     def test_ignores_documents_with_wrong_type(self, real_db):
-        """Should not return documents whose type is not ResourcesInfoCisuWrapper."""
+        """Should not return documents whose type is not resourcesInfoCisu."""
         real_db["messages"].insert_one(
             {
-                "type": "SomeOtherWrapper",
+                "type": "someOtherUseCase",
                 "arrivedAt": datetime(2024, 8, 1),
                 "payload": _RC_RI_PAYLOAD,
             }
@@ -190,13 +190,10 @@ class TestGetLastRcRiByCaseId:
 
     # --- exclude_distribution_id ---
 
-    @pytest.mark.parametrize("rc_ri_type", _RC_RI_TYPES)
-    def test_returns_none_when_only_matching_document_is_excluded(
-        self, real_db, rc_ri_type
-    ):
+    def test_returns_none_when_only_matching_document_is_excluded(self, real_db):
         """When the only matching document is excluded, should return None."""
         real_db["messages"].insert_one(
-            _make_doc(_RC_RI_PAYLOAD, rc_ri_type, _DIST_ID_A, datetime(2024, 8, 1))
+            _make_doc(_RC_RI_PAYLOAD, _RC_RI_TYPE, _DIST_ID_A, datetime(2024, 8, 1))
         )
 
         result = get_last_rc_ri_by_case_id(
@@ -205,18 +202,15 @@ class TestGetLastRcRiByCaseId:
 
         assert result is None
 
-    @pytest.mark.parametrize("rc_ri_type", _RC_RI_TYPES)
-    def test_returns_previous_when_most_recent_document_is_excluded(
-        self, real_db, rc_ri_type
-    ):
+    def test_returns_previous_when_most_recent_document_is_excluded(self, real_db):
         """When the most recent document is excluded, should return the previous one."""
         real_db["messages"].insert_many(
             [
                 _make_doc(
-                    _RC_RI_PAYLOAD, rc_ri_type, _DIST_ID_A, datetime(2024, 1, 1)
+                    _RC_RI_PAYLOAD, _RC_RI_TYPE, _DIST_ID_A, datetime(2024, 1, 1)
                 ),  # old
                 _make_doc(
-                    _RC_RI_PAYLOAD, rc_ri_type, _DIST_ID_B, datetime(2024, 8, 1)
+                    _RC_RI_PAYLOAD, _RC_RI_TYPE, _DIST_ID_B, datetime(2024, 8, 1)
                 ),  # new
             ]
         )
@@ -228,13 +222,16 @@ class TestGetLastRcRiByCaseId:
         assert result is not None
         assert result.payload["distributionID"] == _DIST_ID_A
 
-    @pytest.mark.parametrize("rc_ri_type", _RC_RI_TYPES)
-    def test_exclude_none_behaves_normally(self, real_db, rc_ri_type):
+    def test_exclude_none_behaves_normally(self, real_db):
         """Passing exclude_distribution_id=None must not filter anything."""
         real_db["messages"].insert_many(
             [
-                _make_doc(_RC_RI_PAYLOAD, rc_ri_type, _DIST_ID_A, datetime(2024, 8, 1)),
-                _make_doc(_RC_RI_PAYLOAD, rc_ri_type, _DIST_ID_B, datetime(2024, 3, 1)),
+                _make_doc(
+                    _RC_RI_PAYLOAD, _RC_RI_TYPE, _DIST_ID_A, datetime(2024, 8, 1)
+                ),
+                _make_doc(
+                    _RC_RI_PAYLOAD, _RC_RI_TYPE, _DIST_ID_B, datetime(2024, 3, 1)
+                ),
             ]
         )
 
@@ -245,13 +242,12 @@ class TestGetLastRcRiByCaseId:
 
 
 class TestGetLastRsRiByCaseId:
-    @pytest.mark.parametrize("rs_ri_type", _RS_RI_TYPES)
-    def test_returns_document_when_found(self, real_db, rs_ri_type):
+    def test_returns_document_when_found(self, real_db):
         """Should return a PersistedMessage built from the found document and conform to RS-RI schema."""
         arrived_at = datetime(2024, 8, 1, 14, 0, 0)
         real_db["messages"].insert_one(
             {
-                "type": rs_ri_type,
+                "type": _RS_RI_TYPE,
                 "arrivedAt": arrived_at,
                 "payload": _RS_RI_PAYLOAD,
             }
@@ -261,16 +257,15 @@ class TestGetLastRsRiByCaseId:
 
         assert result is not None
         assert isinstance(result, PersistedMessage)
-        assert result.message_type == rs_ri_type
+        assert result.message_type == _RS_RI_TYPE
         assert result.arrived_at == arrived_at
         assert result.payload == _RS_RI_PAYLOAD
 
-    @pytest.mark.parametrize("rs_ri_type", _RS_RI_TYPES)
-    def test_returns_none_when_not_found(self, real_db, rs_ri_type):
+    def test_returns_none_when_not_found(self, real_db):
         """Should return None when no RS-RI document exists for the given caseId."""
         real_db["messages"].insert_one(
             {
-                "type": rs_ri_type,
+                "type": _RS_RI_TYPE,
                 "arrivedAt": datetime(2024, 8, 1),
                 "payload": _make_rs_ri_payload(
                     _OTHER_RS_RI_CASE_ID,
@@ -282,18 +277,17 @@ class TestGetLastRsRiByCaseId:
 
         assert result is None
 
-    @pytest.mark.parametrize("rs_ri_type", _RS_RI_TYPES)
-    def test_returns_most_recent_document(self, real_db, rs_ri_type):
+    def test_returns_most_recent_document(self, real_db):
         """Should return the document with the latest arrivedAt among multiple matches."""
         real_db["messages"].insert_many(
             [
                 {
-                    "type": rs_ri_type,
+                    "type": _RS_RI_TYPE,
                     "arrivedAt": datetime(2024, 1, 1),
                     "payload": _RS_RI_PAYLOAD,
                 },
                 {
-                    "type": rs_ri_type,
+                    "type": _RS_RI_TYPE,
                     "arrivedAt": datetime(2024, 8, 1),  # le plus récent
                     "payload": _RS_RI_PAYLOAD,
                 },
@@ -306,42 +300,41 @@ class TestGetLastRsRiByCaseId:
 
 
 class TestGetLastRsSrByCaseId:
-    @pytest.mark.parametrize("rs_sr_type", _RS_SR_TYPES)
-    def test_returns_documents_when_found(self, real_db, rs_sr_type):
+    def test_returns_documents_when_found(self, real_db):
         """Should return a list of PersistedMessage built from the found documents and conform to RS-SR schema."""
         rs_sr_1 = {
-            "type": rs_sr_type,
+            "type": _RS_SR_TYPE,
             "arrivedAt": datetime(2024, 8, 1, 14),
             "payload": _make_rs_sr_payload(_RS_RI_CASE_ID, _RS_SR_RESOURCE_ID_1),
         }
         rs_sr_2_v1 = {
-            "type": rs_sr_type,
+            "type": _RS_SR_TYPE,
             "arrivedAt": datetime(2024, 8, 1, 14),
             "payload": _make_rs_sr_payload(_RS_RI_CASE_ID, _RS_SR_RESOURCE_ID_2),
         }
         rs_sr_2_v2 = {
-            "type": rs_sr_type,
+            "type": _RS_SR_TYPE,
             "arrivedAt": datetime(2024, 8, 1, 16),
             "payload": _make_rs_sr_payload(
                 _RS_RI_CASE_ID, _RS_SR_RESOURCE_ID_2, status="DECLENCHE"
             ),
         }
         rs_sr_2_v3 = {
-            "type": rs_sr_type,
+            "type": _RS_SR_TYPE,
             "arrivedAt": datetime(2024, 8, 1, 17),
             "payload": _make_rs_sr_payload(
                 _RS_RI_CASE_ID, _RS_SR_RESOURCE_ID_2, status="DEPART"
             ),
         }
         rs_sr_2_v4 = {
-            "type": rs_sr_type,
+            "type": _RS_SR_TYPE,
             "arrivedAt": datetime(2024, 8, 1, 18),
             "payload": _make_rs_sr_payload(
                 _RS_RI_CASE_ID, _RS_SR_RESOURCE_ID_2, status="ANNULE"
             ),
         }
         same_resource_other_case_rs_sr = {
-            "type": rs_sr_type,
+            "type": _RS_SR_TYPE,
             "arrivedAt": datetime(2024, 8, 1, 19),
             "payload": _make_rs_sr_payload(_OTHER_RS_RI_CASE_ID, _RS_SR_RESOURCE_ID_1),
         }
