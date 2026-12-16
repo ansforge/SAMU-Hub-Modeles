@@ -13,7 +13,7 @@ class TestPersistedMessageFromMongo:
         arrived_at = datetime(2024, 8, 1, 14, 0, 0, tzinfo=timezone.utc)
         doc = {
             "_id": "abc123",
-            "type": "ResourcesInfoCisuWrapper",
+            "type": "resourcesInfoCisu",
             "arrivedAt": arrived_at,
             "payload": {"content": {"key": "value"}},
         }
@@ -21,14 +21,14 @@ class TestPersistedMessageFromMongo:
         result = PersistedMessage.from_mongo(doc)
 
         assert result.id == "abc123"
-        assert result.message_type == "ResourcesInfoCisuWrapper"
+        assert result.message_type == "resourcesInfoCisu"
         assert result.arrived_at == arrived_at
         assert result.payload == {"content": {"key": "value"}}
 
     def test_missing_id_yields_none(self):
         """Should set id=None when _id is absent from the document."""
         doc = {
-            "type": "ResourcesInfoCisuWrapper",
+            "type": "resourcesInfoCisu",
             "arrivedAt": datetime(2024, 1, 1, tzinfo=timezone.utc),
             "payload": {},
         }
@@ -42,7 +42,7 @@ class TestPersistedMessageFromMongo:
         """Should raise KeyError when a required field is absent (corrupted document)."""
         doc = {
             "_id": "abc123",
-            "type": "ResourcesInfoCisuWrapper",
+            "type": "resourcesInfoCisu",
             "arrivedAt": datetime(2024, 1, 1, tzinfo=timezone.utc),
             "payload": {"key": "value"},
         }
