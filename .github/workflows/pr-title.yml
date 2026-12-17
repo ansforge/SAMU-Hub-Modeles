@@ -4,14 +4,22 @@ name: PR title
 
 on:
   pull_request:
-    types: [opened, edited, reopened, synchronize]
+    # Only the title matters. Each run bills >= 1 min, so skip anything else via `if`.
+    types: [opened, edited, reopened]
+
+concurrency:
+  group: pr-title-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
 
 permissions:
   pull-requests: read
 
 jobs:
   semantic-title:
+    # Skipped jobs are not billed. `edited` also fires on body/base changes.
+    if: github.event.action != 'edited' || github.event.changes.title != null
     runs-on: ubuntu-latest
+    timeout-minutes: 2
     steps:
       - uses: amannn/action-semantic-pull-request@v6
         env:
